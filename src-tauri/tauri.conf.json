@@ -13,8 +13,11 @@
     "windows": [
       {
         "title": "詰将棋読み上げ",
-        "minWidth": 500,
-        "minHeight": 300,
+        "width": 600,
+        "height": 500,
+        "minWidth": 600,
+        "minHeight": 500,
+        "resizable": false,
         "fullscreen": false
       }
     ],

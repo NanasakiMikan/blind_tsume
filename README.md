@@ -1,5 +1,9 @@
 # blind_tsume — 詰将棋読み上げツール
 
+## Web アプリ
+
+https://nanasakimikan.github.io/blind_tsume/
+
 KIF ファイルに記述された詰将棋の駒配置を音声で読み上げるデスクトップアプリです。  
 目隠し将棋（ブラインド詰将棋）のトレーニングに使用できます。
 

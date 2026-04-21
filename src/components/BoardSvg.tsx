@@ -32,9 +32,10 @@ const HAND_ORDER = [
 const RANK_CHARS = ["一", "二", "三", "四", "五", "六", "七", "八", "九"];
 
 const CELL = 48;
-const MARGIN_TOP = 28;   // 段番号用
+const MARGIN_TOP = 28;    // 筋番号用
+const MARGIN_BOTTOM = 28; // 下余白（上と対称）
 const MARGIN_LEFT = 28;
-const MARGIN_RIGHT = 28; // 筋番号用
+const MARGIN_RIGHT = 28;  // 段番号用
 const PIECE_FONT_SIZE = CELL * 0.62;
 const PIECE_VERTICAL_OFFSET = 4;
 
@@ -69,7 +70,7 @@ function HandLabel({
 
 export default function BoardSvg({ position }: Props) {
     const svgWidth = MARGIN_LEFT + CELL * 9 + MARGIN_RIGHT;
-    const svgHeight = MARGIN_TOP + CELL * 9;
+    const svgHeight = MARGIN_TOP + CELL * 9 + MARGIN_BOTTOM;
 
     const cells: React.ReactElement[] = [];
 
